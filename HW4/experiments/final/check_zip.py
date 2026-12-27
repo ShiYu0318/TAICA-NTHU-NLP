@@ -2,10 +2,11 @@
 from pathlib import Path
 import sys, os, tempfile, json, zipfile, hashlib
 hw=Path(__file__).resolve().parents[2]
-folder=hw/'runs/resume'
-package=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else next((folder/'package10').glob("*.zip"))
-reference=Path(sys.argv[2]).resolve() if len(sys.argv)>2 else folder/'orig10/v10_share_judge_coder.csv'
-with tempfile.TemporaryDirectory(dir=folder) as tmp:
+if not __debug__:
+    sys.exit("Run without -O to enable notebook checks.")
+package=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else hw/'NLP_HW4_NCU_114502540.zip'
+reference=Path(sys.argv[2]).resolve() if len(sys.argv)>2 else hw/'submission.csv'
+with tempfile.TemporaryDirectory() as tmp:
     os.chdir(tmp)
     with zipfile.ZipFile(package) as z:
         assert z.testzip() is None

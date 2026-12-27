@@ -1,6 +1,6 @@
-# HW4 · Code Generation
+# HW4 Code Generation
 
-[NTU COOL](https://cool.ntu.edu.tw/courses/62124/assignments/413784) · [規範](Assignment4/NLP_HW4_Code_Generation.pdf) · [範例](Assignment4/sample_code.ipynb) · [正式 Notebook](NLP_HW4_NCU_114502540.ipynb) · [版本與分數](VERSIONS.md) · [研究筆記](RESEARCH.md)
+[NTU COOL](https://cool.ntu.edu.tw/courses/62124/assignments/413784) / [規範](Assignment4/NLP_HW4_Code_Generation.pdf) / [範例](Assignment4/sample_code.ipynb) / [正式 Notebook](NLP_HW4_NCU_114502540.ipynb) / [版本與分數](VERSIONS.md) / [研究筆記](RESEARCH.md)
 
 ## V24 正式交件
 

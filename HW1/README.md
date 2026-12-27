@@ -1,9 +1,9 @@
-# HW1 · Word Analogy
+# HW1 Word Analogy
 
 以詞向量的加減運算回答類比題。先評估預訓練向量，再比較自訓模型在不同語料、抽樣比例和訓練設定下的表現。
 
-- [課程規範](Assignment1/NLP_HW1_word_emb.pdf) · [原始範例](Assignment1/main.ipynb) · [語料下載說明](Assignment1/README.md)
-- [正式 Notebook 與英文報告](NLP_HW1_NCU_114502540.ipynb) · [中文閱讀版](docs/NLP_HW1_NCU_114502540_中文版.ipynb)
+- [課程規範](Assignment1/NLP_HW1_word_emb.pdf) / [原始範例](Assignment1/main.ipynb) / [語料下載說明](Assignment1/README.md)
+- [正式 Notebook 與英文報告](NLP_HW1_NCU_114502540.ipynb) / [中文閱讀版](docs/NLP_HW1_NCU_114502540_中文版.ipynb)
 - [繳交 ZIP](NLP_HW1_NCU_114502540.zip) 內含正式 Notebook 與 [requirements.txt](requirements.txt)。
 
 ## 實驗圖表

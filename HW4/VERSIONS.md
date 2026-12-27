@@ -1,6 +1,6 @@
 # HW4 版本與分數
 
-[交件與重播](README.md) · [方法與消融](RESEARCH.md) · [Kaggle 提交紀錄](https://www.kaggle.com/competitions/nthu-nlp-2026-assignment-4-code-generation/submissions)
+[交件與重播](README.md) / [方法與消融](RESEARCH.md) / [Kaggle 提交紀錄](https://www.kaggle.com/competitions/nthu-nlp-2026-assignment-4-code-generation/submissions)
 
 ## 主要改動
 

@@ -1,8 +1,8 @@
-# HW3 · Fact Verification
+# HW3 Fact Verification
 
 以 CFEVER 繁體中文資料做三階段事實查核。對於支持與反駁的判斷，前五句證據必須涵蓋至少一組完整標註，才能計入 FEVER Score。
 
-[作業說明](Assignment3/README.md) · [規範](Assignment3/NLP_HW3_Fact_Verification.pdf) · [原始範例](Assignment3/sample_code.ipynb) · [實作與報告](NLP_HW3_NCU_114502540.ipynb) · [繳交 ZIP](NLP_HW3_NCU_114502540.zip)
+[作業說明](Assignment3/README.md) / [規範](Assignment3/NLP_HW3_Fact_Verification.pdf) / [原始範例](Assignment3/sample_code.ipynb) / [實作與報告](NLP_HW3_NCU_114502540.ipynb) / [繳交 ZIP](NLP_HW3_NCU_114502540.zip)
 
 1. 在完整 Wikipedia 標題中找出候選頁面，保留前五頁。
 2. 用字元 bigram 篩選候選句，再以 MacBERT cross-encoder 重排證據。

@@ -1,6 +1,6 @@
 # HW2：Arithmetic as a language
 
-[規範](Assignment2/NLP_HW2_Arithmetic.pdf) · [原始範例](Assignment2/main.ipynb) · [實作與報告](NLP_HW2_NCU_114502540.ipynb) · [實驗](experiments/) · [繳交 ZIP](NLP_HW2_NCU_114502540.zip)
+[規範](Assignment2/NLP_HW2_Arithmetic.pdf) / [原始範例](Assignment2/main.ipynb) / [實作與報告](NLP_HW2_NCU_114502540.ipynb) / [實驗](experiments/) / [繳交 ZIP](NLP_HW2_NCU_114502540.zip)
 
 ## 介紹
 

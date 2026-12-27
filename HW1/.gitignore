@@ -2,6 +2,5 @@
 /data/ccnews*
 *.gz
 /models/
-docs/
 *.model
 *.npy

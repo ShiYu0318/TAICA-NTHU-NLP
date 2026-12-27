@@ -12,7 +12,7 @@ from paths import WORKSPACE
 from recurrent_study import verify_study
 from train_recurrent import atomic_json
 
-REPOSITORY='ShiYu0318/NTHU-NLP-HW'
+REPOSITORY='ShiYu0318/TAICA-NTHU-NLP'
 WORK_BRANCH='work/hw2-gru-comparison'
 
 

@@ -1,5 +1,7 @@
 # HW2：Arithmetic as a language
 
+[規範](Assignment2/NLP_HW2_Arithmetic.pdf) · [原始範例](Assignment2/main.ipynb) · [實作與報告](NLP_HW2_NCU_114502540.ipynb) · [實驗](experiments/) · [繳交 ZIP](NLP_HW2_NCU_114502540.zip)
+
 ## 介紹
 
 以字元序列生成學習算術運算。`Assignment2/` 保存課程模板與資料，根目錄保存英文 Notebook、最佳權重、環境版本及繳交 ZIP；`data/` 為實驗使用的原始 CSV。
